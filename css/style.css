@@ -269,6 +269,7 @@ body {
 .dropdown-column {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
 }
 
 .dropdown-column h3 {
@@ -277,7 +278,8 @@ body {
     font-weight: bold;
     padding-bottom: 5px;
     display: inline-block;
-    border-bottom: 2px dotted rgb(1, 69, 136);
+    border-bottom: 2px dotted rgb(0, 52, 103);
+    width: auto;
 }
 
 .dropdown-menu a {
